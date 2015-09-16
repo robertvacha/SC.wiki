@@ -8,7 +8,6 @@ Config.init format
 - Example file:
 
     `10 10  10
-
     4 5 5   1 0 0  0 1 0  0 0`
 
     6 5 5   1 0 0  0 1 0  0 0
