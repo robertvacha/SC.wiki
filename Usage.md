@@ -8,8 +8,11 @@ Config.init format
 - Example file:
 
     `10 10  10`
+
     `4 5 5   1 0 0  0 1 0  0 0`
+
     `6 5 5   1 0 0  0 1 0  0 0`
+
     `8 5 5   1 0 0  0 1 0  0 0`
 
 - NOTE: The older SC program required only 10 variables and this is still suported, the 11th variable is only required for the correct visualization of grand canonical simulation
