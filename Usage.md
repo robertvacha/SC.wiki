@@ -7,7 +7,7 @@ Config.init format
 - [position vector]   [orientation of particle]   [orientation of patch]   [0 or 1 indicating switched particle]   [molecular type]
 - Example file:
 
-    `10 10  10
+    `10 10  10\n
     4 5 5   1 0 0  0 1 0  0 0`
 
     6 5 5   1 0 0  0 1 0  0 0
