@@ -32,9 +32,12 @@ Parallel acceleration (enabling OPENMP) compile with:
 
 , where x is the number of threads
 
-Generating documentation:
+Documentation:
+=============
 
-    $ doxygen
+    $ doxygen (in basic SC/ folder)
+
+Documentation is generated in SC/Documentation/html/ folder
 
 Testing:
 
